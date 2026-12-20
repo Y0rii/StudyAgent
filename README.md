@@ -1,18 +1,10 @@
-# لُب
+﻿# لُبّ
 
-وكيل ذكي يساعد الطالبة على تنظيم المذاكرة قبل الاختبارات.
+Arabic study dashboard. Groq handles PDF text summaries, practice questions, and contextual follow-up questions on result pages.
 
-## الفكرة:
-وكيل ذكي يساعد الطلبه على تنظيم خطه فعاله للمذاكره مع توفير كالندر لمتابعه حاله انجاز الطالب والايام المتبقيه على الأختبار واسئله وملخصات على محتوى الماده.
+## Local setup
 
-## المميزات:
-- كالندر لتنظيم خطه فعاله للمذاكره
-- رفع محتوى الماده وتوليد ملخص له
-- توليد أسئلة
-  
+Set `GROQ_API_KEY` in `.env` using a Groq API key. The local server reads the ignored `.env` file. Do not commit it.
 
-## الحالة:
-قيد التطوير 🚧
+Run locally with `node local-server.js`. For Vercel, configure `GROQ_API_KEY` in Project Settings ? Environment Variables and redeploy. `GROQ_MODEL` is optional; the default is `openai/gpt-oss-120b`. PDF upload is limited to 3 MB and extracts selectable text on the server before sending it to Groq.
 
-## التقنيات:
-سيتم تحديدها أثناء البناء..
