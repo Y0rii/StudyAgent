@@ -1,4 +1,5 @@
 ﻿const https = require("node:https");
+require("@napi-rs/canvas");
 const { PDFParse } = require("pdf-parse");
 
 const MAX_PDF_BASE64_LENGTH = 4_000_000;
